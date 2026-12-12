@@ -3,8 +3,21 @@
 const portfolioData = {
   tier1Projects: [
     {
-      id: "llm-serving-kernels",
+      id: "santa-2026",
+      period: "Dec 2026 – Present",
       featuredOrder: 1,
+      title: "Santa 2026: The Elf Calculator",
+      description: "Clean-room C++20 and CUDA (sm_75) multi-engine straight-line arithmetic program synthesizer for Kaggle's Santa 2026 challenge: synthesizing minimum-length programs on a 48-register machine across 1,000 scored puzzles (26,902 targets up to 10^18). Combines StructSolver v3, BigBank v2, D3-MITM, Triwalk v4, a CUDA D2 v6 GPU oracle, and OR-Tools CP-SAT scheduling.",
+      tags: ["C++20", "CUDA", "Program Synthesis", "Optimization", "Kaggle"],
+      links: [
+        { url: "https://github.com/cataluna84/santa-2026-elf-calculator", icon: "🐙", label: "GitHub" },
+        { url: "https://www.kaggle.com/competitions/santa-2026", icon: "📊", label: "Kaggle Competition" }
+      ],
+      metrics: "1,490,379 → 149,210 ops (-90.0%, 1,000/1,000 verified)"
+    },
+    {
+      id: "llm-serving-kernels",
+      featuredOrder: 2,
       title: "LLM Serving & GPU Kernel Engineering",
       description: "Engineered custom CUDA C++ and OpenAI Triton kernels for attention and activation operators, then optimized vLLM serving by separating prompt prefill from autoregressive decode and pooling PagedAttention KV caches on A100/H100 GPUs.",
       tags: ["CUDA C++", "Triton", "vLLM", "GPU Systems", "Inference"],
@@ -14,7 +27,7 @@ const portfolioData = {
     {
       id: "nanogpt-jax",
       period: "Jul 2026 – Present",
-      featuredOrder: 2,
+      featuredOrder: 3,
       title: "NanoGPT with JAX",
       description: "Pure-JAX implementation and research codebase for scalable LLM architectures, spanning NanoGPT-style training and extensions for Cloud TPU workflows. Includes launch tooling for long-horizon sequence-to-sequence translation and language-modeling runs.",
       tags: ["JAX", "Large Language Models", "Cloud TPU", "Distributed Training"],
@@ -28,7 +41,7 @@ const portfolioData = {
     {
       id: "lid",
       period: "Feb 2026 – Apr 2026",
-      featuredOrder: 4,
+      featuredOrder: 5,
       title: "LID — Layer-Wise Multilingual Language ID",
       description: "Unified mechanistic-interpretability and systems study of how language identification emerges through depth in compact foundation models (~0.6B–8B), across Tiny Aya, Gemma 4, Qwen 3 and Qwen 3.5. Covers 67 languages with code-mixing and transliteration stress tests, per-layer quantization, circuit-preserving pruning, script-first early exit, and MatFormer elastic-depth inference.",
       tags: ["PyTorch", "Mechanistic Interpretability", "Model Compression", "Quantization", "Pruning"],
@@ -40,15 +53,15 @@ const portfolioData = {
     },
     {
       id: "arc-agi-3",
-      period: "Apr 2026 – Present",
-      featuredOrder: 7,
+      period: "Apr 2026 – Nov 2026",
+      featuredOrder: 8,
       title: "ARC Prize 2026 (ARC-AGI-3)",
-      description: "Public lab notebook for the $850K ARC-AGI-3 competition. Contains agent zoo, FORGE, BFS, CNN, frame segmenter. Currently at D16 of the competition with multiple evaluation traces.",
-      tags: ["Python", "Reinforcement Learning", "Search Algorithms"],
+      description: "Public lab notebook and open-source agent zoo for the $850K ARC-AGI-3 competition, spanning FORGE, trigger-aware BFS, CNN, Qwen VLM, frame segmenter, offline smoke harnesses, and daily decision logs.",
+      tags: ["Python", "Reinforcement Learning", "Search Algorithms", "Agents"],
       links: [
         { url: "https://github.com/cataluna84/arc-agi-3", icon: "🐙", label: "GitHub" }
       ],
-      metrics: "LB: 0.24 (Best)"
+      metrics: "3,878th / 4,923 · Best LB: 0.24"
     },
     {
       id: "generative-deep-learning",
@@ -63,7 +76,7 @@ const portfolioData = {
     {
       id: "vision-interpretability",
       period: "Jan 2026 – Aug 2026",
-      featuredOrder: 5,
+      featuredOrder: 6,
       title: "Vision Interpretability Project",
       description: "Community-driven effort to reproduce, consolidate and extend core visualizations from the Circuits thread for InceptionV1 — activation maximization, dataset-driven neuron exemplars, curve-detector visualizations and circuit discovery — as one well-documented open-source codebase with reusable notebooks and reproducible pipelines.",
       tags: ["Computer Vision", "Mechanistic Interpretability", "InceptionV1", "Applied ML"],
@@ -77,7 +90,7 @@ const portfolioData = {
     {
       id: "tiny-aya-translation",
       period: "Feb 2026 – Jul 2026",
-      featuredOrder: 3,
+      featuredOrder: 4,
       title: "TinyAya: Simultaneous Translation",
       description: "Turkish↔Hindi speech-to-speech translation for an extremely low-resource language pair. LoRA-adapts a Cohere2 backbone to drive a frozen Moshi depth decoder over Mimi audio codes, with a parallel text \"inner-monologue\" stream. Built the end-to-end corpus, synthetic-speech, audio-token, training and checkpoint pipeline; trained 76,250 steps (2.07 epochs) on a Cloud TPU v6e-16.",
       tags: ["Speech Translation", "Multilingual LLMs", "LoRA", "TPU Training"],
@@ -112,7 +125,7 @@ const portfolioData = {
     {
       id: "cohere-misalignment",
       period: "Apr 2026 – Jun 2026",
-      featuredOrder: 6,
+      featuredOrder: 7,
       title: "Cross-Lingual Emergent Misalignment",
       description: "Does harmful behavior induced in one language transfer through shared representations? Fine-tunes the 3.35B-parameter Tiny Aya family on insecure English text, then measures emergent-misalignment transfer across English, Portuguese, Turkish, Hindi, Marathi, Urdu, Hausa and Yoruba. Finds evidence of a shared internal misalignment direction concentrated in a middle band of layers, confirmed by activation steering using a direction extracted from English data alone.",
       tags: ["AI Safety", "Mechanistic Interpretability", "Multilingual LLMs", "Representation Steering"],
@@ -158,10 +171,10 @@ const portfolioData = {
   arcAgi: [
     {
       year: "2026",
-      title: "ARC Prize 2026 (Active)",
-      placement: "Active Competitor",
-      description: "Currently iterating with agent zoos, frame segmenters, and BFS trigger algorithms.",
-      medal: "🔄"
+      title: "ARC Prize 2026 (ARC-AGI-3)",
+      placement: "3,878th / 4,923",
+      description: "Competed in the $850K ARC-AGI-3 challenge with an open-source agent zoo (FORGE, trigger-aware BFS, CNN, Qwen VLM, and frame segmenter; best public LB 0.24).",
+      medal: "Completed"
     },
     {
       year: "2025",
@@ -204,7 +217,8 @@ const portfolioData = {
     { name: "HMS - Harmful Brain Activity", slug: "hms-harmful-brain-activity-classification", placement: "761/2767", type: "Research", time: "2024", medal: "" },
     { name: "LLM - Detect AI Generated Text", slug: "llm-detect-ai-generated-text", placement: "931/4358", type: "Featured", time: "2023", medal: "" },
     { name: "AI Mathematical Olympiad", slug: "ai-mathematical-olympiad-progress-prize-2", placement: "1068/2212", type: "Featured", time: "2024", medal: "" },
-    { name: "Parkinson's Freezing of Gait", slug: "tlvmc-parkinsons-freezing-gait-prediction", placement: "1069/1379", type: "Research", time: "2023", medal: "" }
+    { name: "Parkinson's Freezing of Gait", slug: "tlvmc-parkinsons-freezing-gait-prediction", placement: "1069/1379", type: "Research", time: "2023", medal: "" },
+    { name: "ARC Prize 2026 - ARC-AGI-3", slug: "arc-prize-2026-arc-agi-3", placement: "3878/4923", type: "Featured", time: "2026", medal: "" }
   ],
 
   githubProjects: [
@@ -226,10 +240,11 @@ const portfolioData = {
   ],
 
   hfModels: [
-    { title: "Unconditional Image Generation", desc: "Custom model architecture for image synthesis. (12 likes)", type: "Image Generation" },
-    { title: "7B Text Generation Model", desc: "Large language model fine-tuned for high-quality text output.", type: "Text Generation" },
-    { title: "Token Classification Suite", desc: "Suite of 6 models fine-tuned for Named Entity Recognition tasks.", type: "NLP" },
-    { title: "Text Classification Models", desc: "Specialized models for text categorization and sentiment.", type: "NLP" }
+    { title: "NanoGPT JAX 181M", desc: "181M-parameter causal language model trained in pure JAX on Cloud TPUs with Muon and Orbax checkpoints.", type: "Text Generation" },
+    { title: "7B Text Generation & PEFT Models", desc: "NeuralPipe-7B-slerp and LoRA/PEFT fine-tuned text generation models.", type: "Text Generation" },
+    { title: "Token Classification Suite", desc: "Suite of 6 XLM-RoBERTa models fine-tuned for multilingual Named Entity Recognition (PAN-X).", type: "NLP" },
+    { title: "Multilingual LID & Text Classification", desc: "LIDL1Bv3 (XLM-RoBERTa language identification) and DistilBERT CLINC intent classification models.", type: "NLP" },
+    { title: "Unconditional Image Generation", desc: "DDPM diffusion model (sd-class-butterflies-32) for unconditional image synthesis.", type: "Image Generation" }
   ],
 
   blog: [
@@ -322,7 +337,7 @@ function createKaggleTable(items) {
         <tbody>${rows}</tbody>
       </table>
       <p style="margin-top: 1rem; font-size: 0.85rem; color: var(--text-muted);">
-        All 21 completed competitions. Rank 1,532 / 202,856 globally.
+        All 22 completed competitions. Rank 2,717 / 229,041 globally.
       </p>
     </div>
   `;
