@@ -26,11 +26,13 @@ RESUME = "mayank_bhaskar_resume.html"
 ABOUT = "aboutme.md"
 
 # URLs that answer scripted requests with a block code regardless of validity:
-# OpenReview's PDF endpoint sits behind Cloudflare and the Apple short domain
-# rejects bare clients. Reported as skipped rather than failed.
+# OpenReview's PDF endpoint and Devpost sit behind bot protection that returns
+# 403 to bare urllib clients, and the Apple short domain rejects bare clients.
+# Reported as skipped rather than failed.
 LINK_ALLOWLIST = (
     "openreview.net/pdf",
     "apps.apple.com",
+    "devpost.com/",
 )
 
 # LinkedIn's non-standard rate-limit code. It says nothing about the resource, so

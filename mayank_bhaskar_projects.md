@@ -2,6 +2,24 @@
 
 ## Current Projects (2026)
 
+### Santa 2026: The Elf Calculator
+**Dec 2026 – Present** | Associated with OM Enterprises — AI Research & Engineering Labs
+
+A clean-room C++20 and CUDA (`sm_75`) multi-engine straight-line arithmetic program synthesizer for the Kaggle Santa 2026 — The Elf Calculator competition, optimizing minimum-length programs over `+`, `-`, `*`, `/` on a 48-register machine across 1,000 scored puzzles (26,902 target integers up to 10^18).
+
+**Highlights:**
+- Reduced total scored operations from 1,490,379 (official baseline) to 149,210 (-90.0%, 5.546 ops/target) with 1,000/1,000 strictly verified solutions
+- Built C++20 engines (`StructSolver v3`, `BigBank v2`, `D3-MITM`, `Triwalk v4` 9-move DAG optimizer) paired with a `CUDA D2 v6` GPU oracle (233M–404M ops/s on RTX 2070)
+- Orchestrated distributed 10-worker Kaggle CPU/GPU sweeps and OR-Tools CP-SAT scheduling with Weights & Biases telemetry
+
+**Skills:** C++20, CUDA, Combinatorial Optimization, Program Synthesis, Kaggle
+
+**Links:**
+- [GitHub: santa-2026-elf-calculator](https://github.com/cataluna84/santa-2026-elf-calculator)
+- [Kaggle: Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026)
+
+---
+
 ### NanoGPT with JAX
 **Jul 2026 – Present** | Associated with OM Enterprises — AI Research & Engineering Labs
 
@@ -23,9 +41,9 @@ A pure-JAX implementation and research codebase for scalable LLM architectures, 
 ---
 
 ### ARC Prize 2026 (ARC-AGI-3)
-**Apr 2026 – Present** | Associated with OM Enterprises — AI Research & Engineering Labs
+**Apr 2026 – Nov 2026** | Associated with OM Enterprises — AI Research & Engineering Labs
 
-A public research notebook and engineering repository for the Kaggle ARC Prize 2026 / ARC-AGI-3 competition, documenting agent-based approaches, experiments, evaluation tooling, and iterative research toward abstract reasoning.
+Finished 3,878th out of 4,923 teams in the $850K Kaggle ARC Prize 2026 / ARC-AGI-3 competition (best public LB probe 0.24). Built a public research notebook and engineering repository documenting an agent zoo (FORGE, trigger-aware BFS, CNN, Qwen VLM, frame segmenter), evaluation tooling, and daily decision logs.
 
 **Focus:**
 - ARC-AGI task solving and generalization
@@ -420,7 +438,7 @@ This portfolio demonstrates:
 
 ## Kaggle Competitions Portfolio
 
-**Rank:** 1,532 of 202,856 Competitors | **Competitions Expert** | **Medals:** 1 Silver, 3 Bronze
+**Rank:** 2,717 of 229,041 Competitors | **Competitions Expert** | **Medals:** 1 Silver, 3 Bronze
 
 Active participant in machine learning competitions spanning AI research, computer vision, NLP, and healthcare applications. Achieved top rankings across diverse problem domains including abstract reasoning, financial forecasting, medical imaging, and natural language processing.
 
@@ -504,6 +522,10 @@ Created sign language recognition systems to enhance educational tools for ASL l
 **1,068th out of 2,212 teams** | 2024  
 Developed AI systems to solve national-level mathematics competition problems. Explored automated theorem proving, symbolic mathematics, and natural language understanding of mathematical problem statements—addressing one of the key benchmarks for advanced AI reasoning capabilities.
 
+**[ARC Prize 2026 - ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3)**  
+**3,878th out of 4,923 teams** | 2026  
+Competed in the third annual ARC Prize ($850K interactive visual-reasoning challenge), building an open-source agent zoo combining FORGE, trigger-aware BFS, frame segmentation, CNNs, and vision-language models with reproducible local smoke harnesses and Kaggle submission automation.
+
 **[Parkinson's Freezing of Gait Prediction](https://www.kaggle.com/competitions/tlvmc-parkinsons-freezing-gait-prediction)**  
 **1,069th out of 1,379 teams** | 2023  
 Built wearable sensor-based systems to predict freezing of gait episodes in Parkinson's patients. Developed time-series models processing accelerometer and gyroscope data, creating early warning systems that could improve patient safety and quality of life.
@@ -532,7 +554,7 @@ Built binary classification systems for spam detection using NLP feature enginee
 
 ### Competition Impact Summary
 
-Through participation in 21+ Kaggle competitions, I have developed expertise across:
+Through participation in 22+ Kaggle competitions, I have developed expertise across:
 
 - **AI/ML Research:** Abstract reasoning, few-shot learning, program synthesis, meta-learning
 - **Computer Vision:** Medical imaging, 3D vision, object detection, image embeddings, sign language recognition  
@@ -541,4 +563,4 @@ Through participation in 21+ Kaggle competitions, I have developed expertise acr
 - **Technical Depth:** Deep learning, ensemble methods, metric learning, multi-task learning, domain adaptation
 - **Industry Experience:** Automated assessment, healthcare AI, quantitative finance, educational technology, assistive technology
 
-**Total Competitions:** 21 completed Kaggle competitions spanning research, industry, and community challenges
+**Total Competitions:** 22 completed Kaggle competitions spanning research, industry, and community challenges
