@@ -2,6 +2,22 @@
 
 ## Current Projects (2026)
 
+### OpenWhispr — ONNX Runtime GPU Acceleration & Unified Speaker Diarization
+**Dec 2026** | Open Source Contributions (`OpenWhispr/openwhispr`)
+
+Two major companion pull requests bringing local GPU-accelerated transcription and real-time/offline multi-speaker diarization to OpenWhispr's Electron + ONNX Runtime stack:
+
+- **Shared ONNX Runtime GPU Pack ([PR #3687](https://github.com/OpenWhispr/openwhispr/pull/3687)):** Added an on-demand Linux CUDA 13.0 / cuDNN 9.13 pack (6 SHA-256-pinned PyPI wheels) and opt-in Windows DirectML support for Cohere Transcribe 2 Nano & 2B inside an isolated `utilityProcess` worker, with strict GPU execution-provider verification, automatic CPU fallback, unified GPU Settings card, 11-locale i18n, and 149/149 passing tests verified on RTX 2070 (Linux CUDA & Windows DirectML, 0 CPU fallbacks).
+- **Unified ONNX Speaker Diarization & Boundary-Chunked Local ASR ([PR #3716](https://github.com/OpenWhispr/openwhispr/pull/3716)):** Built live Diart-style Pyannote Segmentation 3.0 + overlap-free CAM++ embeddings + constrained Hungarian assignment, settled-horizon speaker-boundary local ASR chunking, crash-resumable offline diarization jobs (`~33–35 s/hr` offline, `11.1×` real-time live on RTX 2070) with adaptive `cannotLinkPairs` AHC, an `Auto` speaker stepper, 11-locale i18n, and 660/660 passing tests.
+
+**Skills:** ONNX Runtime, CUDA, DirectML, Speech Diarization, ASR, Electron, TypeScript, Node.js
+
+**Links:**
+- [PR #3687: Shared ONNX Runtime GPU Pack](https://github.com/OpenWhispr/openwhispr/pull/3687)
+- [PR #3716: Unified ONNX Speaker Diarization](https://github.com/OpenWhispr/openwhispr/pull/3716)
+
+---
+
 ### Santa 2026: The Elf Calculator
 **Dec 2026 – Present** | Associated with OM Enterprises — AI Research & Engineering Labs
 
@@ -432,7 +448,9 @@ This portfolio demonstrates:
 - **Industry Experience:** Enterprise software, mobile applications, automation
 - **Competition Success:** Kaggle medals, hackathon wins
 
-**Total Projects:** 15+ major projects spanning research, industry, and open-source contributions
+- **Experiment Tracking:** 1,312 logged Weights & Biases runs across 36 ML projects (including `tinyaya-stage2-tpu` 314 runs, `lid-bench` 208 runs, `2024_hms` 142 runs, `generative-deep-learning` 131 runs, `santa_2026_kaggle` 85 runs, `codec-finetuning` 78 runs, and `llm-architectures` 65 runs)
+
+**Total Projects:** 16+ major projects spanning research, industry, and open-source contributions
 
 ---
 

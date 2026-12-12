@@ -234,6 +234,15 @@ const portfolioData = {
   ],
 
   contributions: [
+    {
+      org: "OpenWhispr (openwhispr)",
+      role: "Contributor · Open PRs #3687 & #3716",
+      desc: "Engineered a Shared ONNX Runtime GPU Pack (on-demand Linux CUDA 13.0 / cuDNN 9.13 + Windows DirectML, 149/149 tests) for Cohere Transcribe 2 Nano/2B and a Unified ONNX Speaker Diarization pipeline (Pyannote 3.0 + overlap-free CAM++ + constrained Hungarian matching, boundary-chunked local ASR, crash-resumable jobs, 660/660 tests).",
+      links: [
+        { url: "https://github.com/OpenWhispr/openwhispr/pull/3687", label: "PR #3687 (ONNX GPU Pack)" },
+        { url: "https://github.com/OpenWhispr/openwhispr/pull/3716", label: "PR #3716 (ONNX Diarization)" }
+      ]
+    },
     { org: "Google DeepMind (penzai)", role: "Contributor", desc: "Contributions to the JAX-based neural network library." },
     { org: "TransformerLens", role: "Contributor", desc: "Contributions to the mechanistic interpretability library for language models." },
     { org: "Kyutai Labs (moshi)", role: "Contributor", desc: "Contributions to the open-source speech-text foundation model." }
@@ -356,12 +365,17 @@ function createGithubCard(item) {
 }
 
 function createCommunityCard(item) {
+  const resources = [
+    ...(item.link ? [{ url: item.link, label: item.linkLabel }] : []),
+    ...(item.links || [])
+  ];
   return `
     <div class="community-card glass">
       <div class="icon">🤝</div>
       <h3>${item.org}</h3>
       <div class="role">${item.role}</div>
-      <p>${item.desc}${item.link ? `<br><a href="${item.link}" target="_blank" rel="noopener">${item.linkLabel} ↗</a>` : ''}</p>
+      <p>${item.desc}</p>
+      ${resources.length ? `<div class="community-resources">${resources.map(r => `<a class="community-resource" href="${r.url}" target="_blank" rel="noopener">${r.label} ↗</a>`).join('')}</div>` : ''}
     </div>
   `;
 }
@@ -439,7 +453,7 @@ document.addEventListener('DOMContentLoaded', () => {
   
   // Community and leadership roles summarized from the research resume.
   const extraCommunity = [
-    { org: "OpenAI", role: "Codex Ambassador Program · Selected for an upcoming cohort", desc: "Onboarding details are forthcoming. Planned first contribution: a beginner-friendly “Build with Codex: Research to Production” workshop in Lucknow, taking a real problem through prototype, user feedback, and toward production, followed by a tutorial, reproducible repository, and workflow/testing recap. The intended audience is AI/ML developers, researchers, students, open-source contributors, and startup engineers across Lucknow and North India; sessions will be in English, with Hindi discussion where helpful. Past event experience includes Digital Domination 2.0, Avinya 2K26 at IIT Kanpur, Cohere Labs Computer Vision sessions, weekly TWIML meetups, and Hack-E-Awadh 2026. Also judged 10+ local AI/ML meetups in Uttar Pradesh and contributed across four teams during Cohere Labs Expedition TinyAya 2026. Public workflow streams show AI research engineering with Factory.ai and Claude Code.", links: [
+    { org: "OpenAI", role: "Codex Ambassador · Dec 2026–Present", desc: "Onboarded as an OpenAI Codex Ambassador (Dec 2026). Brought together 14 local AI builders for the Lucknow Builder Meetup with OpenAI (Dec 9, 2026) to share workflows and product feedback directly with the OpenAI team, and organizing the beginner-friendly “Build with Codex: Research to Production” workshop in Lucknow covering prototyping, user feedback, reproducible repos, and testing across North India's AI/ML builder community. Past event experience includes Digital Domination 2.0, Avinya 2K26 at IIT Kanpur, Cohere Labs Computer Vision sessions, weekly TWIML meetups, and Hack-E-Awadh 2026. Also judged 10+ local AI/ML meetups in Uttar Pradesh and contributed across four teams during Cohere Labs Expedition TinyAya 2026. Public workflow streams show AI research engineering with Factory.ai, Codex, and Claude Code.", links: [
       { url: "https://www.youtube.com/live/YksjEXeB-RE?si=29o3SGvtllzBoG3r", label: "Ambassador introduction" },
       { url: "https://www.youtube.com/live/UeHeCwnX5II?si=juC6Eg3Qgic-C5O2", label: "AI workflow livestream" },
       { url: "https://lnkd.in/p/gT9uKmB5", label: "Digital Domination 2.0" },
@@ -447,6 +461,10 @@ document.addEventListener('DOMContentLoaded', () => {
       { url: "https://lnkd.in/p/gCwbzMPA", label: "Cohere Labs CV sessions" },
       { url: "https://lnkd.in/p/gpU_H3Y8", label: "Weekly TWIML meetup" },
       { url: "https://lnkd.in/p/gGivp-Rf", label: "Hack-E-Awadh 2026" }
+    ] },
+    { org: "Capy.ai", role: "Capy Ambassador · Dec 2026–Present", desc: "Accepted into the Capy Ambassador Program (Dec 2026) to build and share real-world cloud coding-agent workflows with the developer community through reproducible guides, technical videos/livestreams, reusable open-source repos/templates/skills/PRs, and local workshops and meetups.", links: [
+      { url: "https://capy.ai", label: "Capy.ai" },
+      { url: "https://capyai.notion.site/ambassadors", label: "Ambassador Program" }
     ] },
     { org: "Cohere Labs", role: "Open-Science Community Lead (Computer Vision) · Feb 2025–Present", desc: "Lead the Computer Vision sub-field, refining research problems with international collaborators, designing rigorous ablations, and helping move prototypes toward production. Curate talks across Computer Vision, Efficiency, Reinforcement Learning, AI Agents, and Multimodal research, and mentor BIRDS researchers on experiment design, vision-language fine-tuning, and benchmark evaluation.", link: "https://sites.google.com/cohere.com/coherelabs-community/community-programs/computer-vision", linkLabel: "Computer Vision talks" },
     { org: "Yannic Kilcher's Machine Learning Community", role: "Presenter & Research Contributor · Jan 2024–Present", desc: "Lead technical presentations for Daily Paper Discussions and Saturday live author panels on Computer Vision, diffusion and generative models, and mechanistic interpretability. Core contributor to the weekly ARC visual-reasoning group, exploring visual priors, program synthesis, few-shot test-time adaptation, and compositional generalization." },
